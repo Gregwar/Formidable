@@ -57,7 +57,7 @@ class Select extends Field
                     if ($this->allowAdd && !isset($availableOptions[$v])) {
                         $option = new Option;
                         $option->setValue($v);
-                        $option->setLabel($v);
+                        $option->setLabel(htmlspecialchars($v));
                         $this->addOption($option);
                     }
                 }
